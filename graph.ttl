@@ -1,0 +1,6 @@
+@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+
+:小明 rdf:type :人 .
+:小明 :年龄 "25" .
+:小明 :职业 :程序员 .
